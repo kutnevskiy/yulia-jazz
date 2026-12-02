@@ -50,7 +50,8 @@ html{scroll-snap-type:y mandatory;background:#070f20}
 .yv-sec[data-yv-in] .yv-rv{opacity:1;transform:none}
 .yv-orn{width:150px;height:14px;color:var(--brass)}
 .yv-hint,.yv-swipe,.yv-flipnote{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;min-height:24px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,246,251,.72);text-align:center;transition:opacity .3s ease}
-.yv-swap.gone,.yv-tap.gone,.yv-swipe.gone,.yv-flipnote.gone,.yv-level.gone{opacity:0;pointer-events:none}
+.yv-level.gone{opacity:0;pointer-events:none}
+.yv-hint.gone,.yv-swap.gone,.yv-tap.gone,.yv-swipe.gone,.yv-flipnote.gone{opacity:0;pointer-events:none;margin-top:0!important;min-height:0;height:0;overflow:hidden;padding:0}
 .yv-script{font-family:var(--script);font-size:32px;line-height:1.2;color:var(--brass)}
 .yv-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:56px;padding:0 20px;border-radius:28px;font-size:16px;font-weight:400;letter-spacing:.04em;transition:transform .16s var(--eo),background-color .2s ease}
 .yv-btn:active{transform:scale(.97)}
@@ -84,9 +85,9 @@ html{scroll-snap-type:y mandatory;background:#070f20}
 /* 2 envelope */
 .yv-stagebox{position:relative;width:330px;height:560px;flex:none;margin:0 auto}
 .yv-stage{position:absolute;left:0;top:0;width:330px;height:560px}
-.yv-openhint{position:absolute;left:0;right:0;top:118px;font-family:var(--script);font-size:34px;line-height:1.2;color:var(--brass);text-align:center;transition:opacity .3s ease}
+.yv-openhint{position:absolute;left:0;right:0;top:137px;font-family:var(--script);font-size:34px;line-height:1.2;color:var(--brass);text-align:center;transition:opacity .3s ease}
 .yv-stage.open .yv-openhint{opacity:0}
-.yv-env{position:absolute;left:0;top:190px;width:330px;height:214px;cursor:pointer;touch-action:pan-y;-webkit-user-select:none;user-select:none;transition:top .8s var(--edr)}
+.yv-env{position:absolute;left:0;top:209px;width:330px;height:214px;cursor:pointer;touch-action:pan-y;-webkit-user-select:none;user-select:none;transition:top .8s var(--edr)}
 .yv-stage.open .yv-env{top:330px}
 .yv-env>svg{position:absolute;left:0;top:0;width:330px}
 .yv-eback{z-index:1;height:214px}
